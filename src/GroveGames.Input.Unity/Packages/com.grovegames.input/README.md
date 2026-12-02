@@ -1,7 +1,7 @@
 # GroveGames.Input
 
 [![Build Status](https://github.com/grovegs/Input/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/release.yml)
-[![Checks](https://github.com/grovegs/Input/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/checks.yml)
+[![Tests](https://github.com/grovegs/Input/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/tests.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Input)](https://www.nuget.org/packages/GroveGames.Input)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Input)](https://github.com/grovegs/Input/releases/latest)
 
