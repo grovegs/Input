@@ -1,6 +1,6 @@
 {
   "name": "com.grovegames.input",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "displayName": "GroveGames.Input",
   "description": "Prioritized pointer and keyboard events with handled state for .NET and Unity",
   "unity": "6000.7",
