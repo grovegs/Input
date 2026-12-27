@@ -1,11 +1,11 @@
 # GroveGames.Input
 
+Pointer and keyboard events by priority, in C# for Unity and .NET: the first handler that takes a press keeps it until release.
+
 [![Build Status](https://github.com/grovegs/Input/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Input/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Input)](https://www.nuget.org/packages/GroveGames.Input)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Input)](https://github.com/grovegs/Input/releases/latest)
-
-Prioritized pointer and keyboard events with handled state for .NET and Unity
 
 ## Features
 
@@ -68,20 +68,20 @@ An engine feeds a dispatcher from its own input. Positions are in whatever space
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.Input` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.Input` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/Input.git?path=src/GroveGames.Input.Unity/Packages/com.grovegames.input`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/Input.git?path=src/GroveGames.Input.Unity/Packages/com.grovegames.input`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 
