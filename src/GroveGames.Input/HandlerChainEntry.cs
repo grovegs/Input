@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Input;
+namespace GroveGames.Input;
 
 internal readonly struct HandlerChainEntry<T> where T : class
 {

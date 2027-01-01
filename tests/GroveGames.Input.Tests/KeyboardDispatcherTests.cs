@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Input.Tests;
+namespace GroveGames.Input.Tests;
 
 public sealed class KeyboardDispatcherTests
 {

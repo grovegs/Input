@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Input;
+namespace GroveGames.Input;
 
 public interface IPointerCancelHandler : IInputHandler
 {
