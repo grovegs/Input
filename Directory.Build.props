@@ -26,7 +26,7 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Pointer and keyboard events by priority, in C# for Unity and .NET: the first handler that takes a press keeps it until release.</Description>
+    <Description>Pointer and keyboard input by priority, so a press on a button does not reach the game behind it. C# for Unity and .NET.</Description>
     <PackageTags>input;event-handling;unity;gamedev</PackageTags>
   </PropertyGroup>
 

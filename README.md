@@ -1,6 +1,6 @@
 # GroveGames.Input
 
-Pointer and keyboard events by priority, in C# for Unity and .NET: the first handler that takes a press keeps it until release.
+Pointer and keyboard input by priority, so a press on a button does not reach the game behind it. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/Input/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Input/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Input/actions/workflows/checks.yml)
