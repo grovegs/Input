@@ -2,7 +2,7 @@
   "name": "com.grovegames.input",
   "version": "0.4.0",
   "displayName": "GroveGames.Input",
-  "description": "Pointer and keyboard events by priority, in C# for Unity and .NET: the first handler that takes a press keeps it until release.",
+  "description": "Pointer and keyboard input by priority, so a press on a button does not reach the game behind it. C# for Unity and .NET.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Input",
   "changelogUrl": "https://github.com/grovegs/Input/releases",
